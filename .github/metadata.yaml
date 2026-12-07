@@ -2,4 +2,5 @@ description: "Shared root namespace for ISO standards."
 homepage: "https://rule.codes"
 readme:
   family: E
+embedded-target: ISO
 layer: standards
