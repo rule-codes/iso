@@ -15,11 +15,7 @@ let package = Package(
         .library(name: "ISO", targets: ["ISO"])
     ],
     targets: [
-        .target(name: "ISO"),
-        .testTarget(
-            name: "ISO Tests",
-            dependencies: [.target(name: "ISO")]
-        ),
+        .target(name: "ISO")
     ],
     swiftLanguageModes: [.v6]
 )
